@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Aim Trainer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1 class="title">Aim Trainer</h1>
+
+  <div class="controls">
+    <span>Difficulty:</span>
+    <button class="difficulty active" data-level="easy">Easy</button>
+    <button class="difficulty" data-level="medium">Medium</button>
+    <button class="difficulty" data-level="hard">Hard</button>
+
+    <button id="startBtn">START</button>
+  </div>
+
+  <p id="status">Choose difficulty and press START</p>
+
+  <div id="gameArea"></div>
+
+  <div class="stats">
+    <div>Score: <span id="score">0</span></div>
+    <div>Hits: <span id="hits">0</span></div>
+    <div>Misses: <span id="misses">0</span> / 10</div>
+    <div>Accuracy: <span id="accuracy">0%</span></div>
+    <div class="combo">🔥 Combo: <span id="combo">x1</span></div>
+    <div class="best">Best: <span id="best">0</span></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
